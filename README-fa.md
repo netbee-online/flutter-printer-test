@@ -1,16 +1,18 @@
 [فارسی](./README-fa.md) | [English](./README.md)
 
-# flutter-printer-test
+# flutter_printer_test
 
-برنامهٔ Flutter برای آزمایش یکپارچه‌سازی چاپگر.
+پروژه‌ای تازه بر پایهٔ Flutter.
 
 ## شروع کار
 
-Flutter را نصب کنید و فرمان‌های زیر را در پوشهٔ پروژه اجرا کنید.
+این پروژه نقطهٔ شروع ساخت یک برنامهٔ Flutter است.
 
-```sh
-flutter pub get
-flutter run
-```
+اگر این نخستین پروژهٔ Flutter شماست، از منابع زیر شروع کنید.
 
-[مستندات تفصیلی پروژه به انگلیسی](./README.md).
+- [تمرین ساخت اولین برنامهٔ Flutter](https://docs.flutter.dev/get-started/codelab)
+- [نمونه‌های کاربردی Flutter](https://docs.flutter.dev/cookbook)
+
+برای شروع توسعه با Flutter،
+[مستندات آنلاین](https://docs.flutter.dev/) را بخوانید. این مستندات شامل آموزش‌ها،
+نمونه‌ها، راهنمای توسعهٔ موبایل و مرجع کامل API است.
